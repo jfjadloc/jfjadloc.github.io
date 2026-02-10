@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>In Construction | [Your Name]</title>
+    <style>
+        :root {
+            --bg-color: #0a1a12;      /* Deep Midnight Green */
+            --card-bg: #122a1e;       /* Forest Green */
+            --accent: #4ade80;        /* Vibrant Mint */
+            --text-main: #e0e7e1;     /* Soft White */
+            --text-dim: #94a3b8;      /* Muted Gray-Green */
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+        }
+
+        .container {
+            text-align: center;
+            max-width: 600px;
+            padding: 2rem;
+            border: 1px solid rgba(74, 222, 128, 0.1);
+            background: var(--card-bg);
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .status-badge {
+            background: rgba(74, 222, 128, 0.1);
+            color: var(--accent);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin: 1.5rem 0 0.5rem;
+            color: var(--text-main);
+        }
+
+        p {
+            color: var(--text-dim);
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+        }
+
+        .links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            border-top: 1px solid rgba(255,255,255,0.05);
+            padding-top: 20px;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 600;
+            transition: opacity 0.3s;
+        }
+
+        a:hover {
+            opacity: 0.7;
+        }
+
+        /* Subtle Animation for the "Under Construction" feel */
+        .pulse {
+            width: 10px;
+            height: 10px;
+            background-color: var(--accent);
+            border-radius: 50%;
+            display: inline-block;
+            margin-right: 8px;
+            animation: pulse-animation 2s infinite;
+        }
+
+        @keyframes pulse-animation {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.7); }
+            70% { transform: scale(1); box-shadow: 0 0 0 10px rgba(74, 222, 128, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(74, 222, 128, 0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <span class="status-badge">
+            <span class="pulse"></span> Site Under Construction
+        </span>
+        
+        <h1>Building Something Better.</h1>
+        
+        <p>
+            Currently balancing a <strong>Technical Team Lead</strong> role at Yotpo, 
+            completing my <strong>Master's Degree</strong>, and automating everything 
+            with <strong>Slack Workflows</strong>. 
+        </p>
+
+        <p style="font-size: 0.9rem;">
+            A showcase of my 100+ deployments from Proweaver and my current leadership work is coming soon.
+        </p>
+
+        <div class="links">
+            <a href="https://www.linkedin.com/in/YOUR-PROFILE" target="_blank">LinkedIn</a>
+            <a href="mailto:YOUR-EMAIL@gmail.com">Contact Me</a>
+        </div>
+    </div>
+
+</body>
+</html>
