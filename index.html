@@ -1,149 +1,412 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>In Construction | [Your Name]</title>
-    <style>
-        :root {
-            --bg-color: #0a1a12;      /* Deep Midnight Green */
-            --card-bg: #122a1e;       /* Forest Green */
-            --accent: #4ade80;        /* Vibrant Mint */
-            --text-main: #e0e7e1;     /* Soft White */
-            --text-dim: #94a3b8;      /* Muted Gray-Green */
-        }
-
-        body {
-            background-color: var(--bg-color);
-            color: var(--text-main);
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            margin: 0;
-            overflow: hidden;
-        }
-
-        body::before {
-            content: "";
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            /* We use the --x and --y variables we'll set in JS */
-            background: radial-gradient(
-                600px circle at var(--x) var(--y), 
-                rgba(74, 222, 128, 0.08), 
-                transparent 80%
-            );
-            z-index: -1; /* Keep it behind your text */
-            pointer-events: none; /* Make sure users can still click links */
-        }
-
-        .container {
-            text-align: center;
-            max-width: 600px;
-            padding: 2rem;
-            border: 1px solid rgba(74, 222, 128, 0.1);
-            background: var(--card-bg);
-            border-radius: 16px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
-        }
-
-        .status-badge {
-            background: rgba(74, 222, 128, 0.1);
-            color: var(--accent);
-            padding: 5px 15px;
-            border-radius: 20px;
-            font-size: 0.8rem;
-            font-weight: bold;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-        }
-
-        h1 {
-            font-size: 2.5rem;
-            margin: 1.5rem 0 0.5rem;
-            color: var(--text-main);
-        }
-
-        p {
-            color: var(--text-dim);
-            font-size: 1.1rem;
-            margin-bottom: 2rem;
-        }
-
-        .links {
-            display: flex;
-            justify-content: center;
-            gap: 20px;
-            border-top: 1px solid rgba(255,255,255,0.05);
-            padding-top: 20px;
-        }
-
-        a {
-            color: var(--accent);
-            text-decoration: none;
-            font-weight: 600;
-            transition: opacity 0.3s;
-        }
-
-        a:hover {
-            opacity: 0.7;
-        }
-
-        /* Subtle Animation for the "Under Construction" feel */
-        .pulse {
-            width: 10px;
-            height: 10px;
-            background-color: var(--accent);
-            border-radius: 50%;
-            display: inline-block;
-            margin-right: 8px;
-            animation: pulse-animation 2s infinite;
-        }
-
-        @keyframes pulse-animation {
-            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.7); }
-            70% { transform: scale(1); box-shadow: 0 0 0 10px rgba(74, 222, 128, 0); }
-            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(74, 222, 128, 0); }
-        }
-    </style>
-
-    <script>
-        document.addEventListener('mousemove', (e) => {
-            // This updates the --x and --y variables on the <html> element
-            document.documentElement.style.setProperty('--x', e.clientX + 'px');
-            document.documentElement.style.setProperty('--y', e.clientY + 'px');
-        });
-    </script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jan Francis Jadloc · Customizations Team Lead</title>
+<meta name="description" content="Jan — Customizations Team Lead. I lead the developers who build custom Shopify and e-commerce experiences, and I automate the work around them.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <div class="container">
-        <span class="status-badge">
-            <span class="pulse"></span> Site Under Construction
-        </span>
-        
-        <h1>Building Something Better.</h1>
-        
-        <p>
-            Currently balancing a <strong>Technical Team Lead</strong> role at Yotpo, 
-            completing my <strong>Master's Degree</strong>, and automating everything 
-            with <strong>Slack Workflows</strong>. 
-        </p>
+<!-- reusable sparkle star -->
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c.7 6.3 5.7 11.3 12 12-6.3.7-11.3 5.7-12 12-.7-6.3-5.7-11.3-12-12C6.3 11.3 11.3 6.3 12 0z"/></symbol>
+</svg>
 
-        <p style="font-size: 0.9rem;">
-            A showcase of my 100+ deployments from Proweaver and my current leadership work is coming soon.
-        </p>
-
-        <div class="links">
-            <a href="https://www.linkedin.com/in/jan-francis-jadloc-698883138/" target="_blank">LinkedIn</a>
-            <a href="mailto:jfjadloc@gmail.com">Contact Me</a>
-        </div>
+<nav>
+  <div class="wrap">
+    <a href="#top" class="logo"><svg style="color:var(--star)"><use href="#star"/></svg>jan.</a>
+    <div class="links">
+      <a href="#impact">impact</a>
+      <a href="#journey">journey</a>
+      <a href="#work">work</a>
+      <a href="#builds">builds</a>
+      <a href="#toolbox">toolbox</a>
+      <a href="files/Jan-Francis-Jadloc-CV.pdf" target="_blank" rel="noopener">CV</a>
     </div>
+    <a href="#contact" class="pill">say hi</a>
+  </div>
+</nav>
 
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hi reveal"><span class="dot"></span>hi, i'm jan :) based in the Philippines</div>
+    <h1 class="reveal">I turn <em>“can it do that?”<svg><use href="#star"/></svg></em> into “it does now.”</h1>
+    <p class="lede reveal">Customizations Team Lead at Yotpo. With 7+ years building for the web, I've spent the last 5+ years shipping custom review, UGC and loyalty experiences for ecommerce brands worldwide. Now I lead the engineers who do it, and I automate the busywork around them.</p>
+    <div class="hero-cta reveal">
+      <a href="#impact" class="btn primary">see the numbers ↓</a>
+      <a href="files/Jan-Francis-Jadloc-CV.pdf" class="btn ghost" target="_blank" rel="noopener">view my CV ↗</a>
+      <a href="#contact" class="btn ghost">get in touch</a>
+    </div>
+  </div>
+
+  <div class="float f1"><svg><use href="#star"/></svg></div>
+  <div class="float f2"><svg><use href="#star"/></svg></div>
+  <div class="float f3"><svg><use href="#star"/></svg></div>
+  <div class="float f4"><svg><use href="#star"/></svg></div>
+
+  <svg class="sticker" viewBox="0 0 150 150" aria-hidden="true">
+    <defs><path id="circle" d="M75,75 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs>
+    <text><textPath href="#circle">UGC ✦ LOYALTY ✦ SHOPIFY ✦ AUTOMATION ✦ </textPath></text>
+    <use href="#star" x="55" y="55" width="40" height="40" style="color:var(--mint)"/>
+  </svg>
+</header>
+
+<div class="marquee" aria-hidden="true">
+  <div class="track">
+    <span>widget migrations <svg><use href="#star"/></svg> QA standards <svg><use href="#star"/></svg> Salesforce automations <svg><use href="#star"/></svg> team leadership <svg><use href="#star"/></svg> Shopify storefronts <svg><use href="#star"/></svg> AI adoption <svg><use href="#star"/></svg></span>
+    <span>widget migrations <svg><use href="#star"/></svg> QA standards <svg><use href="#star"/></svg> Salesforce automations <svg><use href="#star"/></svg> team leadership <svg><use href="#star"/></svg> Shopify storefronts <svg><use href="#star"/></svg> AI adoption <svg><use href="#star"/></svg></span>
+  </div>
+</div>
+
+<main>
+<!-- ================= IMPACT ================= -->
+<section id="impact">
+  <div class="wrap">
+    <div class="eyebrow reveal"><svg><use href="#star"/></svg>impact</div>
+    <h2 class="reveal">Small team, big numbers.</h2>
+    <p class="sub reveal">These come straight from ticket records, counted as unique tickets. They don't include chatter or comments.</p>
+
+    <div class="stats">
+      <div class="stat feature reveal">
+        <svg class="corner"><use href="#star"/></svg>
+        <div class="num" data-count="482">0</div>
+        <h3>Stores migrated to the new widgets</h3>
+        <p>I started and led the Widget Migrations Initiative: 482 completed migrations across 176 client accounts, with most of it done between Feb 2024 and Feb 2025.</p>
+      </div>
+      <div class="stat reveal">
+        <svg class="corner"><use href="#star"/></svg>
+        <div class="num" data-count="1150" data-plus="">0</div>
+        <h3>Email template migrations</h3>
+        <p>Delivered by my team across 786 client accounts while I led it.</p>
+      </div>
+      <div class="stat reveal">
+        <svg class="corner"><use href="#star"/></svg>
+        <div class="num" data-count="1580" data-suffix="+">0</div>
+        <h3>Tickets assigned &amp; approved</h3>
+        <p>Scoped, routed and approved across Technical Lead, Junior Team Lead and Team Lead.</p>
+      </div>
+      <div class="stat reveal">
+        <svg class="corner"><use href="#star"/></svg>
+        <div class="num" data-count="400" data-suffix="+">0</div>
+        <h3>Customizations built myself</h3>
+        <p>Tickets I owned and shipped as developer and lead.</p>
+      </div>
+      <div class="stat reveal">
+        <svg class="corner"><use href="#star"/></svg>
+        <div class="num" data-count="200">0</div>
+        <h3>QA reviews in 2026</h3>
+        <p>I took over QA for the senior developers after the QA Lead role was merged into theirs.</p>
+      </div>
+      <div class="stat reveal">
+        <svg class="corner"><use href="#star"/></svg>
+        <div class="num" data-count="370" data-suffix="+">0</div>
+        <h3>WordPress sites built</h3>
+        <p>Custom themes built from design specs at Proweaver before I joined Yotpo.</p>
+      </div>
+      <div class="stat reveal">
+        <svg class="corner"><use href="#star"/></svg>
+        <div class="num" data-count="1590">0</div>
+        <h3>Implementations in 2026</h3>
+        <p>Completed by the team I lead across UGC and Loyalty this year.</p>
+      </div>
+      <div class="stat reveal">
+        <svg class="corner"><use href="#star"/></svg>
+        <div class="num" data-count="17">0</div>
+        <h3>Dashboards &amp; reports</h3>
+        <p>9 Salesforce dashboards and 8 Looker Studio reports that turn developer metrics into KPIs.</p>
+      </div>
+      <div class="stat wide reveal">
+        <svg class="corner"><use href="#star"/></svg>
+        <div class="num">4h → 5<small>min</small></div>
+        <h3>Attendance cutoff, automated</h3>
+        <p>I replaced hand-traced Slack logins with a clock-in/out workflow and a Sheets matrix covering the mid and night shifts. Each payroll cutoff now takes minutes instead of an afternoon.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= JOURNEY ================= -->
+<section id="journey">
+  <div class="wrap">
+    <div class="eyebrow reveal"><svg><use href="#star"/></svg>journey</div>
+    <h2 class="reveal">From building themes to building teams.</h2>
+
+    <div class="journey">
+      <div class="step reveal">
+        <div class="node"><svg><use href="#star"/></svg></div>
+        <div>
+          <div class="when">FEB 2025 — PRESENT</div>
+          <h3>Customizations Team Lead · Yotpo</h3>
+          <p>I lead the senior engineers for both product lines, Reviews &amp; UGC and Loyalty. The team builds custom ecommerce implementations for Customer Success, Implementation and Engineering.</p>
+          <ul>
+            <li>Led a 10-developer UGC team, then took ownership of the 4 senior engineers across both product lines after the Nov 2025 restructure.</li>
+            <li>Made 722 ticket assignments, 515 of them in my first four months, then delegated assignment so I could focus on running the team.</li>
+            <li>Designed a tiered KPI and bonus framework with volume targets that scale with monthly demand. Management approved it.</li>
+            <li>Built the business case linking customization work to merchant retention. Leadership uses it in compensation and planning decisions.</li>
+            <li>Wrote the team's QA Scoring Guide and a new Approval Accuracy metric, and led QA calibration across both product lines.</li>
+            <li>Ran a 5-part technical masterclass series. All 5 juniors now deliver on both product lines, with 3,113 UGC and Loyalty tickets between them.</li>
+            <li>Introduced a Zero Tolerance Policy for errors and led the team's adoption of Claude for reporting.</li>
+            <li>Still the team's final technical checkpoint, with 200 QA reviews completed.</li>
+            <li>Completed Lead@YotpoPH, a 5-day leadership program with an external executive coach.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="step reveal">
+        <div class="node"><svg><use href="#star"/></svg></div>
+        <div>
+          <div class="when">APR 2024 — FEB 2025</div>
+          <h3>Customizations Junior Team Lead · Yotpo</h3>
+          <p>I co-led day-to-day delivery and developer coaching while running one of the team's largest platform migration programs.</p>
+          <ul>
+            <li>Led the Widget Migrations Initiative, moving 482 stores across 176 accounts from V2 to V3 widgets ahead of the deprecation. I reported progress every two weeks to the Director of UGC Support.</li>
+            <li>Oversaw 1,150 Email Template Editor migrations across 786 accounts, and assigned or routed 568 tickets in 10 months.</li>
+            <li>Coordinated developers, CSMs and client approvals across migration batches, starting with high-value accounts.</li>
+            <li>Drafted the team's performance improvement policy and ran monthly evaluations for 10 developers.</li>
+            <li>Ran the Project Quality Scoring Initiative, built the team's first Looker Studio dashboard, and set up a routing workflow that sends extension, dispute and ticket requests to team leads.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="step reveal">
+        <div class="node"><svg><use href="#star"/></svg></div>
+        <div>
+          <div class="when">FEB 2023 — APR 2024</div>
+          <h3>Customization Technical Lead · Yotpo <span class="tag">first in this role</span></h3>
+          <p>I was the first person in this role, and I built the processes, training and technical standards the team still uses.</p>
+          <ul>
+            <li>Delivered 226 customization projects myself for enterprise and mid-market brands, while also assigning or routing 296 tickets.</li>
+            <li>Ran the Design Partners rollout of the V3 reviews widgets and the new email builder with launch brands, reporting to the Director of Professional Services.</li>
+            <li>Led a multi-storefront V3 rollout for an enterprise retail brand, using staged and duplicate-theme deployments to protect live storefronts.</li>
+            <li>Designed the widget migration process (replicate, get client approval, push live) and built the migration queue dashboard the initiative grew from.</li>
+            <li>Led onboarding, training and code reviews, and introduced Git and Sourcetree to the team. I also built the Developer Standing tracker, which the team still uses in 2026.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="step reveal">
+        <div class="node"><svg><use href="#star"/></svg></div>
+        <div>
+          <div class="when">SEP 2021 — JAN 2023</div>
+          <h3>Web Customization Developer · Yotpo</h3>
+          <p>I built custom review widgets, galleries, email templates and landing pages for ecommerce brands worldwide.</p>
+          <ul>
+            <li>Delivered 135 customization projects tracked in Salesforce, and started training new developers within 5 months of joining.</li>
+            <li>Wrote the team's Common Customization Guidelines and helped move ticketing from Wrike to Salesforce.</li>
+            <li>Covered the night shift, including client calls with retail and DTC brands.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="step reveal">
+        <div class="node"><svg><use href="#star"/></svg></div>
+        <div>
+          <div class="when">JUN 2021 — SEP 2021</div>
+          <h3>Outsource Developer (Freelance) · Proweaver</h3>
+          <ul>
+            <li>Built 20 custom WordPress theme sites from design specs, responsive and cross-browser on desktop and mobile.</li>
+            <li>Audited and refactored HTML, CSS and PHP code to keep it clean and standards-compliant.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="step reveal">
+        <div class="node"><svg><use href="#star"/></svg></div>
+        <div>
+          <div class="when">SEP 2020 — JUN 2021</div>
+          <h3>Outsource Representative · Proweaver <span class="tag">first in this role</span></h3>
+          <ul>
+            <li>Was the link between 4 senior in-house developers and 8 freelance outsource developers, and cleared their technical blockers.</li>
+            <li>Wrote the team's QA guidelines and ran SOP onboarding and updates for all 8 outsource developers.</li>
+            <li>Completed 400+ QA reviews of outsourced website builds in 10 months, following each one through to final delivery.</li>
+            <li>Built and maintained the account tracker for project status, turnaround times and handoffs.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="step reveal" style="padding-bottom:0">
+        <div class="node"><svg><use href="#star"/></svg></div>
+        <div>
+          <div class="when">APR 2019 — JUN 2021</div>
+          <h3>Web Developer · Proweaver</h3>
+          <ul>
+            <li>Delivered 350+ custom WordPress websites, about 12–18 a month for 26 months, turning design mockups into responsive, cross-browser builds.</li>
+            <li>Set up standard procedures for post-launch revisions, which shortened turnaround on client requests.</li>
+            <li>Worked with management and development leads to prioritize the backlog and resolve technical blockers.</li>
+            <li>Checked front-end and back-end code for maintainability, accessibility and web standards.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SELECTED WORK ================= -->
+<section id="work">
+  <div class="wrap">
+    <div class="eyebrow reveal"><svg><use href="#star"/></svg>selected work</div>
+    <h2 class="reveal">Sites I built at Proweaver.</h2>
+    <p class="sub reveal">A few of the 370+ custom WordPress sites I built from design mockups between 2019 and 2021. Hover over a card to scroll through the full page.</p>
+    <div class="work">
+      <a class="site reveal" href="https://www.kingsbridgehomehealthcare.com/" target="_blank" rel="noopener">
+        <div class="frame">
+          <div class="bar"><i></i><i></i><i></i><span class="url">kingsbridgehomehealthcare.com</span></div>
+          <div class="shot"><img src="images/work/kingsbridge-home-health.webp" alt="Homepage of Kingsbridge Home Health Services" loading="lazy"><div class="fallback">Kingsbridge Home Health Services</div></div>
+        </div>
+        <div class="info">
+          <div class="kind">Home health care · WordPress</div>
+          <h3>Kingsbridge Home Health Services</h3>
+          <p>Custom WordPress theme for a home care agency. It has a photo slider hero, service and careers pages, caregiver recruitment, assessment and referral flows, and an embedded map.</p>
+          <span class="visit">visit site ↗</span>
+        </div>
+      </a>
+      <a class="site reveal" href="https://www.dnatrucking.com/" target="_blank" rel="noopener">
+        <div class="frame">
+          <div class="bar"><i></i><i></i><i></i><span class="url">dnatrucking.com</span></div>
+          <div class="shot"><img src="images/work/dna-trucking.webp" alt="Homepage of DNA Trucking" loading="lazy"><div class="fallback">DNA Trucking</div></div>
+        </div>
+        <div class="info">
+          <div class="kind">Intermodal freight · WordPress</div>
+          <h3>DNA Trucking</h3>
+          <p>Custom WordPress theme for a freight carrier. It has a rotating cargo banner, a parallax section, quote and appointment request calls to action, and careers and vehicle pages.</p>
+          <span class="visit">visit site ↗</span>
+        </div>
+      </a>
+      <a class="site reveal" href="http://www.relianthospiceinc.com/" target="_blank" rel="noopener">
+        <div class="frame">
+          <div class="bar"><i></i><i></i><i></i><span class="url">relianthospiceinc.com</span></div>
+          <div class="shot"><img src="images/work/reliant-hospice.webp" alt="Homepage of Reliant Hospice" loading="lazy"><div class="fallback">Reliant Hospice</div></div>
+        </div>
+        <div class="info">
+          <div class="kind">Hospice care · WordPress</div>
+          <h3>Reliant Hospice</h3>
+          <p>Custom WordPress theme for a hospice provider. It has service pages, referral and contact flows, and a responsive layout for desktop and mobile.</p>
+          <span class="visit">visit site ↗</span>
+        </div>
+      </a>
+      <div class="site reveal">
+        <div class="frame">
+          <div class="bar"><i></i><i></i><i></i><span class="url">lovingcarehealthprovider.com</span></div>
+          <div class="shot"><img src="images/work/loving-care-health.webp" alt="Homepage of Loving Care Health Provider" loading="lazy"><div class="fallback">Loving Care Health Provider</div></div>
+        </div>
+        <div class="info">
+          <div class="kind">Home health care · WordPress</div>
+          <h3>Loving Care Health Provider</h3>
+          <p>Custom WordPress theme for an in-home care provider, with a welcome section, a mission statement and a photo gallery of the team and services.</p>
+          <span class="visit off">live site currently unavailable</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BUILDS ================= -->
+<section id="builds">
+  <div class="wrap">
+    <div class="eyebrow reveal"><svg><use href="#star"/></svg>things i've built</div>
+    <h2 class="reveal">Systems that make the team faster.</h2>
+    <p class="sub reveal">I built most of these without backend access, using whatever tools were in reach.</p>
+
+    <div class="builds">
+      <div class="build reveal">
+        <div class="icon"><svg><use href="#star"/></svg></div>
+        <h3>Widget Migrations Initiative</h3>
+        <p>A company-wide push to move merchants onto the new widget experience. I scoped it, created the tickets and kept delivery on track for a full year.</p>
+        <div class="chips"><span class="chip">Shopify</span><span class="chip">JavaScript</span><span class="chip">Project lead</span></div>
+        <div class="result"><b>482</b> stores migrated across <b>176</b> accounts</div>
+      </div>
+      <div class="build reveal">
+        <div class="icon"><svg><use href="#star"/></svg></div>
+        <h3>Salesforce → Sheets KPI pipeline</h3>
+        <p>A SOQL-to-Sheets feed that refreshes every 4 hours. It pulls ticket data and scores developer KPIs automatically, so nobody reviews them by hand. I built it solo, without code access.</p>
+        <div class="chips"><span class="chip">SOQL</span><span class="chip">Google Sheets</span><span class="chip">Looker Studio</span></div>
+        <div class="result">KPI scoring went from <b>manual</b> to <b>automatic</b></div>
+      </div>
+      <div class="build reveal">
+        <div class="icon"><svg><use href="#star"/></svg></div>
+        <h3>Shift attendance system</h3>
+        <p>Slack clock-in/out and break workflows feed a Sheets matrix for the mid and night shifts.</p>
+        <div class="chips"><span class="chip">Slack Workflows</span><span class="chip">Google Sheets</span></div>
+        <div class="result">Each cutoff went from <b>~4 hours</b> to <b>~5 minutes</b></div>
+      </div>
+      <div class="build reveal">
+        <div class="icon"><svg><use href="#star"/></svg></div>
+        <h3>QA Audit Trail &amp; Approval Accuracy</h3>
+        <p>Weekly scoring emails show each developer their own QA and approval scores, backed by a standard rubric shared across both product lines.</p>
+        <div class="chips"><span class="chip">Salesforce</span><span class="chip">QA rubric</span><span class="chip">Reporting</span></div>
+        <div class="result">One <b>shared QA standard</b> for UGC &amp; Loyalty</div>
+      </div>
+      <div class="build reveal">
+        <div class="icon"><svg><use href="#star"/></svg></div>
+        <h3>Developer dev-store onboarding</h3>
+        <p>A guide that walks every developer through setting up their own Shopify dev store with the review and loyalty widgets installed.</p>
+        <div class="chips"><span class="chip">Shopify</span><span class="chip">Documentation</span></div>
+        <div class="result">New developers set up <b>on their own</b></div>
+      </div>
+      <div class="build reveal">
+        <div class="icon"><svg><use href="#star"/></svg></div>
+        <h3>AI-assisted team workflows</h3>
+        <p>I led the seniors' move to Claude for tracking their numbers, and I'm working on merging both product lines' knowledge so every senior covers UGC and Loyalty.</p>
+        <div class="chips"><span class="chip">Claude</span><span class="chip">Change management</span></div>
+        <div class="result">Seniors check their <b>own numbers</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TOOLBOX ================= -->
+<section id="toolbox">
+  <div class="wrap">
+    <div class="eyebrow reveal"><svg><use href="#star"/></svg>toolbox</div>
+    <h2 class="reveal">What I work with.</h2>
+    <div class="tools reveal">
+      <span class="tool">Shopify</span>
+      <span class="tool">Liquid</span>
+      <span class="tool">JavaScript</span>
+      <span class="tool">TypeScript</span>
+      <span class="tool">PHP</span>
+      <span class="tool">HTML &amp; CSS</span>
+      <span class="tool">WordPress</span>
+      <span class="tool">Salesforce</span>
+      <span class="tool">SOQL</span>
+      <span class="tool">Looker Studio</span>
+      <span class="tool">Google Sheets</span>
+      <span class="tool">Slack Workflows</span>
+      <span class="tool">Git &amp; Sourcetree</span>
+      <span class="tool">Wrike</span>
+      <span class="tool">Email templates</span>
+      <span class="tool">Claude</span>
+      <span class="tool">QA &amp; standards</span>
+      <span class="tool">Client calls</span>
+      <span class="tool">Team leadership</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<div class="wrap">
+  <div class="contact reveal" id="contact">
+    <svg class="bg-star a"><use href="#star"/></svg>
+    <svg class="bg-star b"><use href="#star"/></svg>
+    <h2>Let's build something good.</h2>
+    <p>Want to talk about a customization project, an automation or how I run a team? Reach out.</p>
+    <div class="row">
+      <a class="btn" href="mailto:jfjadloc@gmail.com">jfjadloc@gmail.com</a>
+      <a class="btn alt" href="files/Jan-Francis-Jadloc-CV.pdf" download>download CV ↓</a>
+      <a class="btn alt" href="https://www.linkedin.com/in/jfjadloc/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn alt" href="https://github.com/jfjadloc" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr"></span> Jan Francis Jadloc</span>
+    <span><a href="mailto:jfjadloc@gmail.com">email</a> · <a href="https://www.linkedin.com/in/jfjadloc/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/jfjadloc" target="_blank" rel="noopener">GitHub</a> · <a href="files/Jan-Francis-Jadloc-CV.pdf" target="_blank" rel="noopener">CV</a></span>
+    <span>made with ✦ and a lot of tickets</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
 </body>
 </html>
